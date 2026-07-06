@@ -19,7 +19,7 @@ func main() {
 
 	handlers.Handler(r)
 
-	fmt.Println("Starting Go API ...")
+	fmt.Println("Starting Go API at http://localhost:8000 ...")
 
 	err := http.ListenAndServe("localhost:8000", r)
 
